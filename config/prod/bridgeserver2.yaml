@@ -10,8 +10,8 @@ parameters:
   AwsAutoScalingMaxSize: "2"
   AwsAutoScalingMinSize: "2"
   AwsEbHealthReportingSystem: enhanced
-  AwsSnsBounceNotificationEndpoint: akash.shinde@avegenhealth.com
-  AwsSnsNotificationEndpoint: akash.shinde@avegenhealth.com
+  AwsSnsBounceNotificationEndpoint: bridge+snsbounce@avegenhealth.com
+  AwsSnsNotificationEndpoint: bridge+prod_ops_notif@avegenhealth.com
   SpringProfilesActive: default
   BootstrapAdminEmail: !ssm /bridgeserver2-prod/BootstrapAdminEmail
   BootstrapAdminPassword: !ssm /bridgeserver2-prod/BootstrapAdminPassword
