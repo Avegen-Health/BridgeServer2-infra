@@ -11,7 +11,7 @@ parameters:
   AwsAutoScalingMinSize: '1'
   AwsEbHealthReportingSystem: enhanced
   AwsSnsBounceNotificationEndpoint: bridgepf-uat-bounce-notifications@sagebase.org
-  AwsSnsNotificationEndpoint: akash.shinde@avegenhealth.com
+  AwsSnsNotificationEndpoint: !ssm /bridgeserver2-uat/AwsSnsNotificationEndpoint
   BootstrapAdminEmail: !ssm /bridgeserver2-uat/BootstrapAdminEmail
   BootstrapAdminPassword: !ssm /bridgeserver2-uat/BootstrapAdminPassword
   BridgeEnv: uat
